@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+dist/
+.env-metadata.json
+play_game.py
+quick_test.py
+screenshots/
+test_render_modes.py
+uv.lock
+RENDER_MODES_GUIDE.md
+example_ascii_eval.py
+.venv/
+.DS_Store
+AGENTS.md
+array_states/
